@@ -8,7 +8,7 @@ Let's start with:
 
 **You must have an Inform game compiled as a Glulx game file.**
 
-If you have a Glulx game, [read this page instead][zcode-doc].
+If you have a Z-code game, [read this page instead][zcode-doc].
 
 [zcode-doc]: https://github.com/erkyrath/iosfizmo/wiki/How-to-Turn-Your-Inform-Game-Into-an-iOS-App
 
@@ -334,4 +334,6 @@ To create the final build, you will need a third Provisioning Profile: the `Dist
 
 (When the font is large, the "window width" of the status line is quite small -- it's measured in characters, after all. You may have to adjust your status-line code to fit the tighter width.)
 
-(Note that when you change the font size or device orientation, the status line does not redraw right away. It only redraws after you enter a move. This is inherent to the Z-machine architecture, sadly.)
+- If the player types "quit", the game will end with a menu that offers only a "restart" option. (This is unlike IosFizmo, which offers "restart" and "restore".)
+
+- If your game calls glk_exit() or glk($1), the game will end with a menu that says "A serious error has occurred." Sorry about that. If you really need to write code that ends the game, use the normal Inform quit features or the I6 @quit opcode.
