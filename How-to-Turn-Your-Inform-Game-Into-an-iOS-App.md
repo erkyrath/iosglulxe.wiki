@@ -52,7 +52,7 @@ This is not an Xcode tutorial. Xcode is Apple's development environment; it's pr
 
 For an introduction to Xcode, and the process of releasing an iOS app, read Apple's [Start Developing iOS Apps][startdevelop] guide. (The same guide, and all the rest of the Xcode documentation, is included inside Xcode itself. There's a reason it's a gig and a half large.)
 
-[startdevelop]: https://developer.apple.com/library/ios/#referencelibrary/GettingStarted/RoadMapiOS/Introduction/Introduction.html
+[startdevelop]: https://developer.apple.com/support/xcode/
 
 This document is also not a Git tutorial. [Git][] is the version control system I use. You don't have to know anything about it, really. You can download all the Glulxe source code inside Xcode, and then ignore Git thereafter.
 
